@@ -1,0 +1,59 @@
+{
+  "seeds": {
+    "calibration": 21611,
+    "contexts": 98771,
+    "labels": 64381
+  },
+  "priority": [
+    "fries",
+    "rb",
+    "float",
+    "rings",
+    "waffle",
+    "cone"
+  ],
+  "cases": 10000,
+  "withOptions": 8463,
+  "blocked": 1537,
+  "prompts": 6571,
+  "alternatives": 3671,
+  "predictions": 8463,
+  "accuracy": 0.8456812,
+  "majorityAccuracy": 0.8456812,
+  "auc": 0.6494218,
+  "recall": 0,
+  "brier": 0.1249165,
+  "brierSkill": 0.0428187,
+  "ece": 0.012073,
+  "logLoss": 0.410706,
+  "observedRate": 0.1543188,
+  "predictedRate": 0.1633041,
+  "liftMae": 0.0182919,
+  "confidence": 0.99977,
+  "positivePrecision": 1,
+  "signEce": 0.0565432,
+  "signBrier": 0.0483112,
+  "coverage": 0.6571,
+  "safety": 1,
+  "abstention": 1,
+  "replanning": 1,
+  "agreement": 0.7217299,
+  "agentGain": 0.2916128,
+  "baselineGain": 0.2282593,
+  "oracleGain": 0.3124754,
+  "regret": 0.0208626,
+  "delta95": [
+    0.0596006,
+    0.0671063
+  ],
+  "zeroDrinkLift": {
+    "agentGain": 0.1586929,
+    "baselineGain": 0.1344041
+  },
+  "p50Ms": 0.009864,
+  "p95Ms": 0.014984,
+  "p99Ms": 0.078185,
+  "opsPerSec": 85853,
+  "node": "v24.22.3",
+  "arch": "x64"
+}
