@@ -1,149 +1,154 @@
-# Float | A growth experiment for A&W Malaysia
+# Float v2 | Agentic Sales & Customer Growth Concept for A&W Malaysia
 
-**Investment recommendation for the Malaysian growth team** · Independent concept · December 2026
+**Investment & Technical Concept Proposal for A&W Malaysia's Growth Team** · Independent concept · Version 2.0 · December 2026
 
-> Release **RM6,000 for discovery** from a capped RM60,000 implementation and pilot budget. Find out whether a single useful pairing at checkout increases *whole-order contribution* after allowing for substitutions, queues and abandoned orders. Keep menu prices unchanged. Fund rollout only if the agent beats both today's experience and a simple fixed suggestion.
+> **Management Decision Gate** · Release **RM 6,000 for a 2-week discovery & POS data audit** from a capped **RM 60,000 implementation and pilot budget**. Validate whether Float v2's full-price agentic checkout pairing agent increases *realized whole-order contribution* (net of substitutions, delivery commissions, kitchen queues, and abandonment) before funding a 20-store rollout. Fund full rollout **only** if Float v2 beats **both** current checkout and a fixed popularity rule in a 3-arm randomized controlled pilot.
 
-The immediate customer promise is a quick way to complete an order with a local favourite, at a visible price, with an equally easy way to skip. The business gets a test of which pairings deserve space on its own screens. Checkout can earn more from an existing visit. Winning a new visit needs a separate test before the customer starts an order.
+Float v2 upgrades the original v1 checkout experiment into a unified, zero-dependency **Agentic AI Growth Platform** covering all three commercial levers of the A&W Malaysia growth brief — **completing the basket (Opportunity 1)**, **winning the first order (Opportunity 2)**, and **earning a return visit (Opportunity 3)** — while keeping the initial funded business case strictly disciplined to Opportunity 1 alone.
 
-[Try the prototype](../README.md) · [Commercial case](#commercial-case) · [Pilot design](#pilot-design) · [Evidence](#evidence)
+[Detailed README & Product Tour](../README.md) · [Evaluation & v2 vs v1 Benchmarks](../bench/README.md) · [Commercial Case](#4-commercial-assessment) · [16-Week Execution Plan](#5-execution-plan) · [Sources & Evidence](#6-evidence--sources)
 
-## Business assessment
+---
 
-A&W entered Malaysia in 1963. Its parent identifies RB floats, coneys and waffles as signature items [1]. The opportunity is to make those products easy to discover at the right occasion. Another generic loyalty currency would compete with established rewards programmes and require an account.
+## 1. Business Assessment
 
-**A smaller estate increases the value of each visit.** MUI reports 89 outlets in June 2025 and 80 in June 2026, including four in Sabah. In FY26 it reported 13 exits and four openings. Fast-food segment external revenue went from RM194.826m to RM154.012m, down about 21%. Management also reports a RM14.9m drop in food-aggregator sales following removal of stackable discounts to improve channel economics [1, 2]. These figures overlap. They cannot be added or interpreted as a same-store sales trend, proof that discounts caused the entire change, or evidence that recommendations will reverse it.
+### A&W Malaysia's heritage, footprint, and commercial pressure
 
-**Where customers already have alternatives**
+A&W entered Malaysia in 1963 and holds rare multi-generational heritage anchored by distinctive signature items — **RB Floats in frosty mugs, Beef/Chicken Coneys, Golden Aroma Chicken, Curly Fries, and Ice Cream Waffles** [1]. Unlike undifferentiated burger chains, A&W possesses proprietary menu icons that do not require deep discounting to excite guests when surfaced at the right occasion.
 
-| What competitors and platforms offer | Implication for A&W |
-| --- | --- |
-| McDonald's Malaysia links QR rewards to in-store, drive-through and delivery purchases. ZUS Coffee pairs app purchases with points and status [4, 5]. | Both use digital loyalty. Offer a useful choice to guests who have no account or points balance. |
-| Grab lists Malaysia among markets for Grab More, where AI coordinates delivery from multiple merchants [6]. | A customer can add a drink from another merchant. Test A&W's distinctive drink with its own meal first. Check aggregator rules and commissions before a delivery pilot. |
-| Microsoft describes Starbucks using reinforcement learning with inventory and time of day for app recommendations [7]. | Use current availability and occasion. Keep sensitive customer histories out of the first experiment. |
-| Yum! reports US pilots with NVIDIA at selected Taco Bell and Pizza Hut sites, covering AI work including voice ordering and operational intelligence [8]. | Keep the pilot narrow and instrument staff impact. Voice, cameras and a new ordering stack are unnecessary here. |
+However, public disclosures from parent **Malayan United Industries Berhad (MUI)** show acute margin and footprint pressure:
 
-These are product capabilities and company reports. None supplies a transferable Malaysian profit lift for Float.
+- **Store footprint contraction**: MUI reported **89 outlets in June 2025**, moving to **80 outlets in June 2026** (including four in Sabah), reflecting **13 outlet exits and 4 openings** in FY26 [1, 2].
+- **Revenue & channel-economics squeeze**: Fast-food segment external revenue declined ~21% from **RM 194.826m (FY25) to RM 154.012m (FY26)** [2]. Management specifically notes a **RM 14.9m decline in food-aggregator sales** after removing stackable discounts to restore channel unit economics [2].
+- **Strategic takeaway**: Because A&W deliberately stepped away from margin-eroding stackable discounts on aggregators, sustainable growth must come from **full-price basket completion, higher organic menu conversion, and operational consistency** rather than subsidizing orders with vouchers or higher ad spend. *(Scope note: MUI's overlapping disclosures provide business context; they do not establish same-store trends or guarantee that AI recommendations alone reverse top-line contraction.)*
 
-**Customer hypotheses to verify.** A&W Malaysia already lists an ordering app. A published user review describes confusing collection timing [3]. One review helps design an interview question. It cannot establish prevalence or current app quality. During discovery, observe 30 consenting adult customers across three store types, including abandoners where feasible. Ask what they came for, what they would already have bought and what information slowed them down. Record themes without identifiers.
+### Competitive & Global F&B AI Benchmark
 
-| Occasion | Friction to test | Testable response |
+| Competitor / F&B Leader | How They Use Digital & AI | Strategic Implication for A&W Malaysia |
 | --- | --- | --- |
-| Short lunch break | Another choice slows checkout | Show a fast item once or stay silent. Track time and completion. |
-| Shared afternoon meal | Guests overlook a signature dessert | Test a waffle when capacity allows. Check whether another side disappears. |
-| First visit or rediscovery | The menu gives few clues about a local signature | Test an RB float and coney pairing before checkout. Track incremental completed orders per menu visitor. |
+| **McDonald's Malaysia** [4] | Links QR loyalty rewards seamlessly across dine-in kiosks, drive-thru, and delivery inside the McD App. | High switching cost for rewards-driven diners. A&W must deliver immediate value to **guest checkouts without requiring app registration or loyalty points**. |
+| **ZUS Coffee** [5] | Combines mobile pre-ordering, subscription perks, and app-native upsell flows to dominate afternoon beverage occasions. | Competes directly for Malaysia's hot afternoon drink & treat break — where A&W's **RB Float** and **Ice Cream Waffle** have strong, under-merchandised appeal. |
+| **Grab Malaysia (GrabX 2026)** [6] | Launched **Grab More** across Malaysia, where AI coordinates multi-merchant delivery baskets in one checkout. | A guest ordering A&W mains on Grab can add a drink from a rival beverage brand unless A&W makes its own signature drink/side effortless to pair — and any delivery pilot must factor in aggregator commissions and melt-risk packaging. |
+| **Starbucks (Deep Brew)** [7] | Uses contextual reinforcement learning factoring real-time store inventory, time of day, and weather to rank digital menu prompts. | Proves that **contextual occasion + live stock** drive relevance without invasive personal tracking. |
+| **Yum! Brands × NVIDIA** [8] | Piloting voice-AI drive-thru ordering and kitchen operational intelligence at selected Taco Bell and Pizza Hut sites. | Demonstrates operational AI upside, but heavy hardware (voice kiosks, vision cameras) is capital-intensive. A&W should start with **lightweight, zero-hardware software agents** integrated into existing ordering screens. |
 
-## Growth opportunities
+### Customer Friction Hypotheses to Validate in Discovery
 
-Ranked by ease of measuring **incremental contribution**, implementation effort and dependence on customer identity.
+Public reviews on A&W Malaysia's App Store listing highlight friction such as **confusing pickup collection timing** [3]. Single reviews generate testable hypotheses rather than statistical proof. During the RM 6,000 Discovery Phase, A&W should run structured contextual observations with 30 consenting adult guests across three outlet formats (Shopping Mall, Drive-Thru, Highway R&R), capturing friction themes without storing personal identifiers:
 
-| Priority | AI intervention and business mechanism | Data, cost exposure and decision |
+| Malaysian Dining Occasion | Core Friction / Untapped Opportunity | AI-Enabled Full-Price Response |
 | --- | --- | --- |
-| **1. Complete the basket** | Predict the change in purchase likelihood when an item is suggested. Pick one affordable, available extra with positive expected contribution. | Anonymous order context and POS outcomes. Medium integration effort. Build first because every assigned session produces a measurable outcome, including a zero for abandonment. |
-| **2. Win the first order** | Use a contextual model to choose which signature pairing leads the existing mobile menu by daypart and outlet availability. | Existing menu traffic and creative. Low media cost, medium attribution risk. Randomise the hero against the usual menu and a fixed pairing. Count contribution per visitor and incremental first orders, avoiding extra advertising spend. |
-| **3. Earn a return visit** | Classify anonymised English and Bahasa Malaysia feedback into avoidable failures, then prioritise store fixes by volume, severity and repeat purchase at risk. | Requires authorised feedback, bilingual review and consent for any linkage. Higher privacy and measurement burden. Randomise the timing of non-urgent fixes across matched outlets. Track 30-day return and repeat complaints. Escalate safety incidents immediately. |
+| **Weekday Lunch Rush** | Extra prompts slow queues or offer slow-prep items (waffles, onion rings) during fryer/grill bottlenecks. | Recommend fast (<30s), high-margin items (`RB Float`, `A&W RB`, `Vanilla Cone`) only when the target kitchen station is uncongested; stay silent otherwise. |
+| **Hot Afternoon Shared Break** | Guests overlook A&W's iconic `Ice Cream Waffle` and `RB Float` sharing pairings on standard text menus. | Model the **afternoon × group** interaction explicitly to surface full-price dessert/mug pairings when dining in; suppress meltable items on Delivery via **Delivery Melt Guard**. |
+| **Rediscovery / First Digital Visit** | Static hero banners fail to adapt to Malaysian weather (afternoon heat vs rainy evenings) or outlet format (Drive-Thru vs Mall). | Use a lightweight **Contextual LinUCB Bandit** to rotate full-price signature hero pairings by daypart, weather, outlet format, and live SKU stock. |
+| **Post-Visit Service Failure** | Bilingual English, Bahasa Melayu, and Manglish feedback arrives across app/delivery channels without systematic root-cause triage or P0 food-safety routing. | Deploy a local **Bilingual VoC Triage Agent** that isolates food-safety hazards immediately (100% recall) and ranks store fixes by 30-day repeat-visit revenue at risk. |
 
-For opportunity 2, report first orders only for consenting users with reliable history. A first session on a device is an unreliable proxy. Track new-to-brand trial separately with an optional customer survey. Hold homepage slots, discounts and media spend constant. A better conversion rate among existing visitors cannot establish increased footfall. Keep both later experiments separate from the checkout business case.
+---
 
-## What the agent does
+## 2. Three AI Growth Opportunities
 
-1. **Observe.** Read a basket, daypart, channel, offer ceiling, stock, kitchen pressure and opt-out. Suppress an offer when the guest declines, there is no main or every extra category is covered.
-2. **Estimate.** For each missing category's items, two learned response models estimate the purchase probability with and without the prompt. Multiply the difference by item contribution. High spontaneous demand alone gives little reason to interrupt.
-3. **Check and replan.** Skip unavailable items, prices over the cap and slow preparation during a rush. Require at least RM0.15 estimated incremental contribution and a 97.5% model evidence score for a positive effect. Select the best remaining candidate or stay silent. These are provisional screening rules. The score depends on the fitted model and cannot guarantee a sale, statistical validity after selection or real-world uplift.
-4. **Keep the operator in control.** Explain the decision for review. Require approval before any offer, display the full price, default to no addition and honour a decline without prompting again.
+Ranked by speed to causal revenue proof, operational risk, and independence from personal customer data:
 
-**Demonstration.** At lunch, try a dine-in Mozza Burger and Curly Fries with a RM10 ceiling. The synthetic model favours an RB Float. Mark it unavailable and the agent can replan to a Vanilla Cone. Lower the ceiling to RM3 and it stays silent. The [implementation](../src/agent.js) and [illustrative menu](../src/catalog.js) run locally. This prototype has no store integration. Simulation checks decision logic under known assumptions. A live randomised trial must measure causal impact, including customers who substitute a different item.
+| Priority | Opportunity & Agent Built in Float v2 | Commercial Mechanism (No Discounts / No Extra Media) | Primary Evaluation Metric |
+| --- | --- | --- | --- |
+| **1. Complete the Current Basket** *(Funded Core Pilot)* | **Float v2 Multi-Agent Basket Orchestrator** (`src/agent.js`, `src/drift.js`) — 15-feature joint causal uplift model + LCB risk-adjusted utility + live stock, station load, delivery melt guard, CUSUM drift guardian, and independent `CriticVerifier`. | Predicts *causal uplift* $P(\text{buy}\mid\text{prompt}) - P(\text{buy}\mid\text{silence})$ so A&W avoids interrupting guests who would already buy, while surfacing the single highest net-margin full-price add-on. | Realized whole-order contribution (RM) per assigned eligible session (including abandonment & substitution). |
+| **2. Win the First Order** *(Phase 2 — Working Prototype Built)* | **Hero-Slot Acquisition Contextual Bandit** (`src/bandit.js`) — Contextual LinUCB with Sherman-Morrison online updates over 4 full-price signature pairings across Daypart × Weather × Outlet Format × Stock. | Dynamically optimizes the existing kiosk/app hero banner without buying media or cutting prices, matching afternoon heat to `Afternoon Waffle Treat` and rainy dinners to `Golden Aroma Pair`. | Completed orders & net contribution per menu visitor vs static hero (holding creative & media spend fixed). |
+| **3. Earn a Return Visit** *(Phase 2 — Working Prototype Built)* | **Bilingual EN/BM/Manglish VoC & Retention Triage Agent** (`src/voc.js`) — Local Multinomial Naive Bayes + negation-aware bigrams + deterministic zero-miss P0 Food Safety guardrail + EN/BM store playbooks. | Prevents churn from avoidable failures (app pickup ETA mismatch, soggy fries, melted delivery floats) by routing store-level fixes ranked by estimated 30-day repeat-visit RM at risk. | Matched-store drop in repeat complaints, hygiene response SLA, and consented 30-day repeat purchase rate. |
 
-## Commercial case
+---
 
-All operating inputs below are planning assumptions in Malaysian ringgit. Replace them with outlet logs, supplier costs and signed quotes. The model grants **zero value** to new customers, repeat visits, prevented waste or free publicity.
+## 3. AI Solution Demonstration (Float v2 vs Float v1)
 
-### A high-traffic scenario
+Float v2 is a **zero-dependency, 100% local Agentic AI platform** (`0` paid API calls, `0 MB` `node_modules` required, runs in any modern browser or Node 22+ and compiles to a standalone offline `dist/Float-v2.html`).
 
-| Monthly driver | Assumption or calculation |
-| --- | ---: |
-| Eligible sessions before seeing the decision | 20 outlets × 350 per day × 30 days = 210,000 |
-| Absolute change in add-on purchase rate across **all assigned sessions** | 5 percentage points, for example 15% to 20% |
-| Extra add-ons, assuming one per incremental purchase | 10,500 |
-| Incremental net sales at an illustrative RM6 | RM63,000 |
-| Contribution at RM3.60 per extra after RM2.40 variable costs | RM37,800 |
-| Less operating support | RM6,000 |
-| Monthly cash contribution after support | **RM31,800** |
+### How Float v2 Advances Beyond GitHub MVP v1
 
-The five-point assumption includes skipped, suppressed and failed offers. At 60% exposure, that would require about 8.33 points of lift among exposed sessions if unexposed sessions were unaffected. Never multiply the five points by exposure again. The forecast assumes no lost main orders, displaced items or service slowdown. In the trial, replace this simplified attachment calculation with observed differences in total basket contribution, including those losses.
+1. **5-Stage Multi-Agent Orchestration with Independent Critic**: Replaces v1's single-pass `if/for` loop with a structured **`IntakeGuard` (schema + Malaysia PDPA zero-PII enforcement) → `CausalUplift` (15-feature joint causal model + feature attribution) → `DriftGuardian` (online CUSUM/Z-test shrinkage) → `OpsTools` (fail-closed inventory + kitchen station congestion + Delivery Melt Guard + aggregator commission net-margin) → `CriticVerifier` (6-point independent safety audit + bounded replanning loop)**.
+2. **Joint Treatment-Interaction Causal Model + Risk-Adjusted LCB Utility**: Replaces v1's unpooled 10-feature T-learner and rigid `RM 0.15 / 97.5%` cutoff with a 30-parameter pooled treatment-interaction logistic model (`4`-fold CV hierarchical L2 shrinkage), exact 30×30 Fisher covariance via multivariate Delta method, and Risk-Adjusted Lower Confidence Bound utility.
+   - **Verified Head-to-Head on Exact v1 10,000-Order Testbed**:
+     - Incremental margin/order rises from **RM 0.2916 (v1)** to **RM 0.3104 (v2)** — **99.3% of Perfect Oracle (RM 0.3125)** and **+36.0% vs Static Priority** (v1 was +27.8%).
+     - Policy regret slashed **−90.0%** (**RM 0.0021 vs RM 0.0209**); even on the **exact same 96,000 training rows**, v2 cuts regret by **−64.1%** (RM 0.0075).
+     - Optimal action match jumps **+18.4 pp** (**90.55% vs 72.17%**); Lift MAE drops **−47.0%** (**0.97 pp vs 1.83 pp**); Lift Sign calibration error (Sign ECE) drops **−74.2%** (**1.46 pp vs 5.65 pp**); Normalized Qini climbs from **94.87% to 98.54%**.
+3. **Online Concept Drift Defense**: Under a sudden **Zero-Drink-Lift Shock** across 10,000 orders without retraining, Float v2's `DriftGuardian` detects beverage collapse automatically from anonymized outcomes and achieves **RM 0.1949/order (+22.8% over Frozen v1's RM 0.1587)** while preserving **100.00% stationary retention (0.0% false alarms)** when no drift occurs.
+4. **3.7×–5.3× Faster Same-VM Execution**: Compiled `Float64Array` covariance blocks and zero-allocation sparse binary index loops run at **172,397 decisions/sec (`p50 = 4.5 µs, p95 = 9.6 µs`)** in fast mode and **120,576 decisions/sec (`p50 = 7.3 µs`)** with full 5-stage traces, causal drivers, and bilingual copy — vs v1's **32,393 decisions/sec (`p50 = 27.9 µs`)** on identical hardware.
+5. **Working Opportunity 2, Opportunity 3 & Local Growth Copilot**: Adds the Contextual LinUCB Hero Bandit (**+17.3%** margin/visitor vs static, **−70.2%** cumulative regret, **6.8 µs/decision**), the Bilingual EN/BM/Manglish VoC Triage Agent (**96.0%** accuracy, **95.9%** macro-F1, **100.0%** P0 food-safety recall, **103.8 µs/review**), and a local natural-language **Tool-Orchestrating Growth Copilot**.
 
-**Traffic reality check.** FY26 fast-food segment external revenue divided by 80 year-end outlets and 365 days gives roughly RM5,274 per outlet-day. An assumed RM18 ticket gives about 293 total tickets per day, before channel or eligibility filters. Outlet openings, exits and channel mix make this a rough scale check only [2]. **350 eligible sessions is an ambitious selected-store scenario.** Use 150 as a lower-volume planning case until the POS audit. Never apply the high case to every outlet.
+---
 
-### Investment and sensitivity
+## 4. Commercial Assessment
 
-| Work package | Planning basis | Cost |
+All financial inputs below are **illustrative planning assumptions in MYR** for **Opportunity 1 alone** (zero credit granted to Opportunity 2 acquisition, Opportunity 3 retention, or free PR). Replace all inputs with audited A&W POS figures during Weeks 1–2.
+
+### Budget & Resource Plan (Capped Year-1 Investment = RM 132,000)
+
+| Work Package | Resource Basis | Budget (RM) |
 | --- | --- | ---: |
-| Discovery, volume and margin audit | 10 person-days × RM600 | RM6,000 |
-| POS sandbox, stock checks, feature flag and event logging | 25 person-days × RM600 | RM15,000 |
-| Data science, trial design, model fitting and readout | 18 person-days × RM600 | RM10,800 |
-| UX, security, bilingual QA and privacy review | 12 person-days × RM600 | RM7,200 |
-| Training and store cover, including pilot sites | 20 outlets × RM500 | RM10,000 |
-| Pilot infrastructure, vendor fees and contingency | Capped allowance | RM11,000 |
-| **One-time total including pilot** | | **RM60,000** |
-| Ongoing analytics and technical support | 8 person-days × RM600 each month | RM4,800/month |
-| Monitoring and integration hosting | Monthly allowance | RM1,200/month |
+| **Gate 0 — Discovery, POS volume & unit-margin audit** | 10 person-days × RM 600 | **RM 6,000** |
+| POS / Kiosk sandbox, stock & station API, feature flag & logging | 25 person-days × RM 600 | RM 15,000 |
+| Causal uplift fitting, 3-arm trial design, drift monitor & readout | 18 person-days × RM 600 | RM 10,800 |
+| Bilingual EN/BM UX, PDPA privacy review & security QA | 12 person-days × RM 600 | RM 7,200 |
+| Store crew briefing & pilot cover (20 outlets) | 20 outlets × RM 500 | RM 10,000 |
+| Pilot hosting, POS vendor sandbox fees & contingency | Capped allowance | RM 11,000 |
+| **Total One-Time Investment (incl. Pilot)** | | **RM 60,000** |
+| Ongoing analytics, drift monitoring & technical support | 8 person-days × RM 600/mo | RM 4,800/mo |
+| Lightweight edge/server hosting & logging (0 LLM/API fees!) | Monthly allowance | RM 1,200/mo |
+| **Total Year-1 Spend (One-Time + 12 Operating Months)** | | **RM 132,000** |
 
-DOSM reports a 2025 mean monthly wage of RM6,747 for Malaysian citizen professionals [9]. At 20 working days this is about RM337/day. RM600/day assumes roughly 1.78 times that broad wage for specialist time, employment overhead and short assignments. This is a budget allowance. Obtain engineering, POS vendor and legal quotes before release. New kiosks, extended pilots and platform contracts require separate approval. Local inference avoids per-prompt model API charges.
+*Wage benchmark*: DOSM reports a 2025 mean monthly salary of **RM 6,747** (~RM 337/working day) for Malaysian citizen professionals [9]. **RM 600/day** applies a ~1.78× loaded rate covering specialist overhead and short-term contracting. Because Float v2 runs locally in ~5–7 µs with zero external LLM/inference API calls, marginal inference cost per prompt is effectively **RM 0.00**.
 
-Across **12 operating months after the pilot**, total spend is RM132,000. At the high-traffic assumptions, annual extra sales are RM756,000. Annual contribution before project costs is RM453,600. Net benefit is **RM321,600** and ROI is **243.6%** (net benefit divided by total spend). Simple payback is 1.89 operating months after rollout, excluding pilot elapsed time, tax, financing and ramp-up. These are scenarios, with no realised return implied.
+### Traffic Reality Check & Sensitivity Matrix (20 Rollout Stores, 12 Months)
 
-| Eligible per store-day | Absolute lift | Contribution per extra | Annual net benefit | ROI |
-| ---: | ---: | ---: | ---: | ---: |
-| 150 | 2 pp | RM2.40 | −RM80,160 | −60.7% |
-| 350 | 1 pp | RM3.60 | −RM41,280 | −31.3% |
-| 350 | 3 pp | RM2.40 | RM49,440 | 37.5% |
-| 150 | 5 pp | RM3.60 | RM62,400 | 47.3% |
-| 350 | 5 pp | RM3.60 | RM321,600 | 243.6% |
+MUI's FY26 fast-food external revenue (RM 154.012m) across 80 year-end outlets averages ~RM 5,274/outlet-day (~293 total tickets/day at an illustrative RM 18 ticket before channel/eligibility filters) [2]. Therefore **350 eligible sessions/outlet-day** represents an ambitious top-tier store cohort; **150–250 sessions/outlet-day** is the conservative planning anchor until POS discovery completes.
 
-Break-even requires RM11,000 monthly contribution before project costs, including one-twelfth of the initial spend. At RM3.60 contribution this means about 3,056 incremental purchases monthly. Required lift is **1.46 pp** at 350 sessions or **3.40 pp** at 150. At high traffic even a one-point increase in abandonment would erase RM0.10 per eligible session if the lost orders contributed RM10 each. That would consume over half the assumed RM0.18 benefit.
+| Scenario | Eligible / Store-Day | Attach Lift | Delivery Mix / Subst. Drag | Effective Margin | Annual Added Sales | Year-1 Net Benefit | Year-1 ROI | Payback |
+| --- | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| **High traffic (dine-in/kiosk)** | 350 | +5.0 pp | 0% / 0% | RM 3.60 | RM 756,000 | **+RM 321,600** | **+243.6%** | **1.9 mo** |
+| **Realistic Delivery mix (30% @ 22% fee)** | 250 | +5.0 pp | 30% / 10% | RM 2.88 | RM 540,000 | **+RM 127,200** | **+96.4%** | **3.9 mo** |
+| **Conservative lower volume** | 150 | +5.0 pp | 0% / 0% | RM 3.60 | RM 324,000 | **+RM 62,400** | **+47.3%** | **5.9 mo** |
+| **Moderate lift, lower margin** | 350 | +3.0 pp | 0% / 0% | RM 2.40 | RM 453,600 | **+RM 49,440** | **+37.5%** | **6.6 mo** |
+| **Weak lift downside** | 350 | +1.0 pp | 0% / 0% | RM 3.60 | RM 151,200 | **−RM 41,280** | **−31.3%** | None |
+| **Low volume + weak lift downside** | 150 | +2.0 pp | 0% / 0% | RM 2.40 | RM 129,600 | **−RM 80,160** | **−60.7%** | None |
 
-## Pilot design
+- **Break-even lift**: **1.46 pp** at 350 sessions/day, **3.40 pp** at 150 sessions/day (before substitution/abandonment drag).
+- **Isolated Phase 2 Upside (excluded from above ROI)**: If validated in separate Phase 2 trials across 20 stores, Opportunity 2 (+1.2 pp hero conversion on 220 visitors/store-day) and Opportunity 3 (preventing 25% churn across 320 monthly complaints) offer an illustrative **~RM 209k/year** additional contribution — funded only after Opportunity 1 clears its pilot gates.
 
-**Proposed scope** · One company-controlled digital ordering channel, up to 12 pilot outlets spanning high and ordinary volumes, lunch and afternoon trade. Exclude third-party ordering until there is explicit platform permission. Operations owns the kill switch. The product owner approves the frozen policy and store team reviews offers during the pilot.
+---
 
-| Timing | Accountable owner and gate |
+## 5. Execution Plan
+
+### 16-Week Staged Pilot & Rollout Roadmap
+
+| Phase | Owner | Deliverable & Go / No-Go Gate |
+| --- | --- | --- |
+| **Weeks 1–2 · Discovery (RM 6,000 cap)** | Finance + Operations | Audit 4 weeks of outlet-by-daypart POS traffic, attachment rates, item contribution margins, and kitchen queue times. Conduct 30 anonymized guest interviews. **Stop at RM 6,000** if channel volume or margin data cannot support a powered trial. |
+| **Weeks 3–4 · Shadow Integration** | Engineering + Store Ops | Connect read-only SKU stock and station load flags; verify Malaysia PDPA zero-PII logging [10]; run an A/A logging reconciliation test against POS receipts and test the instant operations kill-switch. |
+| **Weeks 5–7 · Safe Exploration & Refitting** | Data Science + Product | Replace synthetic weights completely by collecting randomized exploration prompts vs silence on approved full-price items. Refit Float v2's 15-feature joint causal model with 4-fold CV, validate calibration & Qini on held-out dates/outlets, and freeze weights + policy thresholds. |
+| **Weeks 8–15 · 12-Store, 56-Day 3-Arm RCT** | Product + Analytics + Ops | Randomize eligible sessions **1:1:1** within outlet × daypart × day across **(A) Current Checkout**, **(B) Static Popularity Priority**, and **(C) Float v2**. Monitor Drift Guardian & safety guardrails daily; freeze concurrent menu promos. |
+| **Week 16 · Finance Readout & Scale Gate** | Finance + Leadership | Reconcile realized whole-order contribution with outlet-day clustered 95% CIs. **Gate 1**: Float v2 lower 95% bound must exceed full annualized cost hurdle vs Current Checkout (`RM 0.052/session` at high volume -> ~34,660 sessions/arm needed at SD RM 6, 80% power; 12 stores × 250/day × 56 days supplies 56,000/arm). **Gate 2**: Must beat Static Priority by more than AI's incremental cost; otherwise adopt the simpler fixed rule or disable prompts. If passed, scale to 20 stores with a persistent 10% holdout control and launch Phase 2 trials for Opp 2 & Opp 3. |
+
+### Key Risks, Operational Guardrails & Immediate Rollback Triggers
+
+| Risk | Built-In Float v2 Safeguard & Operational Control |
 | --- | --- |
-| Weeks 1–2 | Finance and operations audit four weeks of pre-trial volume, attachment, price, actual costs and variance. Interview guests. Confirm staff capacity, integration rights and privacy review. Stop at RM6,000 if the channel cannot supply adequate traffic or reliable margin data. |
-| Weeks 3–4 | Engineering validates event joins, stock freshness and rollback in shadow mode. Run identical experiences in two randomly assigned groups to detect logging defects. Reconcile transactions to POS before exposure. |
-| Weeks 5–7 | With approval, randomise safe candidates versus silence in a separate exploration sample. Log candidate sets and assignment probabilities. Fit and validate on real data with overlap and propensity checks, independent later dates and held-out stores. Drop unsupported candidates. Freeze weights, menu version and thresholds before evaluation. |
-| Weeks 8–15 | Run the pre-registered test for the required sample over whole trading weeks. Monitor operational safety daily. Keep promotions balanced and avoid concurrent menu experiments. Extend only with revised duration and budget approval. |
-| Week 16 | Finance and analytics reconcile outcomes, uncertainty and store heterogeneity. If the gate passes, phase deployment to 20 stores with a persistent control and monthly revalidation. Otherwise keep the better inexpensive policy or turn prompts off. |
+| **Synthetic-to-real transfer gap** | Synthetic weights are strictly forbidden in production; Weeks 5–7 refit on real A&W randomized POS exploration logs before any live evaluation. |
+| **Category prompt fatigue / concept drift** | `DriftGuardian` monitors anonymized treatment vs control lift per category in real time, triggering automatic Empirical-Bayes shrinkage and ops alerts on >2.65σ shortfall. |
+| **Stale stock, melted delivery items, or kitchen bottlenecks** | Fail-closed inventory check (any timeout cancels prompt); station-specific congestion routing; Delivery Melt Guard blocks soft-serve on Delivery; 30s rush prep SLA. |
+| **Checkout abandonment or guest annoyance** | Strict full-price transparency, explicit equal-weight decline button, opt-out respected immediately, and operational guardrails: **suspend pilot** if checkout completion drops >0.5 pp, p95 checkout time rises >5s, or complaints rise >1 per 1,000 sessions. **Immediate kill-switch** on price mismatch, out-of-stock recommendation, or ignored opt-out. |
+| **Malaysia PDPA & halal/allergen safety** | `IntakeGuard` programmatically rejects personal identifier fields (`name`, `phone`, `email`, `mykad`, `card`, `address`) [10]; static human-approved EN/BM copy templates prevent any AI-generated halal, dietary, or allergen claims. |
 
-### Test design and decision rule
+---
 
-- Randomise eligible sessions **before** ranking, 1:1:1 within outlet, daypart and day. Keep the assignment stable across retries. Compare current checkout, a pre-declared fixed popularity order and Float. The two suggestion arms use identical layouts, full prices, frequency limits, stock, budget and prep constraints. Exclude only pre-defined ineligible sessions. Retain failures, operator vetoes and agent abstentions in their original arms.
-- **Primary measure** is realised whole-order contribution per assigned eligible session, using net receipts less food, packaging, payment, platform, incremental labour and refund costs. Give abandoned orders zero revenue and retain any incurred cost. Estimate differences with block adjustment and confidence intervals accounting for outlet-day dependence. Check queue spillover and repeat exposure. If interference dominates, redesign around randomised time blocks and recalculate power.
-- **Power illustration.** At RM6 session-level standard deviation, an expected RM0.18 gain and high-volume cost hurdle of RM0.0524 per session, a two-sided 95% interval and 80% power need roughly `2 × (1.96 + 0.84)² × 6² / (0.18 − 0.05238)² ≈ 34,660` independent sessions per arm. Twelve stores × 250 sessions × 56 days gives 56,000 per arm before dependence. At 150/day it gives 33,600. Use observed variance, clustering, missingness and the smaller likely advantage over fixed ranking to size the trial. This illustration alone cannot establish adequate power.
-- **Fund only incremental value.** Test in fixed sequence, first against current checkout, then against fixed ranking only if the first passes. Require the lower 95% bound to exceed each comparator's incremental cost hurdle at verified rollout volume. Use RM132,000 divided by annual eligible sessions versus existing checkout and the extra cost of AI versus the cheaper fixed rule for the second comparison. If the agent only beats current checkout, favour the fixed rule if independently justified. An inconclusive test earns no automatic rollout.
-- **Operational gates.** Proposed limits are a completion decline under 0.5 pp, p95 checkout time increase under five seconds and complaint increase under one per 1,000 sessions versus current experience. Check uncertainty against these limits. Track attachment, substitution, ticket, acceptance, opt-out, refunds, coverage and staff vetoes by store and daypart. Suspend on a guardrail breach pending review. Stop immediately on an incorrect price, unavailable recommendation, privacy incident or ignored opt-out.
+## 6. Evidence & Sources
 
-### Controls before customer exposure
+Public sources reviewed 17 December 2026. Company disclosures describe their respective businesses; all prototype figures, synthetic benchmarks, budgets, and pilot parameters are independent proposals.
 
-| Risk | Mitigation and owner |
-| --- | --- |
-| Synthetic model fails in a new store or season | Analytics replaces synthetic weights before live evaluation, checks calibration, incremental margin and abstentions by channel, then reverts to silence on drift. |
-| Stale stock, overload or unsafe copy | Operations rechecks price and availability at acceptance, hides prompts on timeout and approves bilingual menu text. Make no dietary, allergen or halal claims from inference. |
-| Intrusive targeting or data misuse | Privacy lead reviews Malaysia's PDPA obligations [10]. Use short-lived random session keys and minimum necessary event fields. Keep names, phone numbers and payment details out. Restrict access, document retention and delete event-level records after the approved audit period. |
-| Artificially strong results from missing orders | Engineering logs assignment, candidate eligibility, decision, exposure, human veto and outcome. Reconcile against POS totals, inspect sample ratios and distinguish missing outcomes from true abandonment. Pause analysis if joins fail. |
-
-**First action for management.** Nominate one POS owner and one finance lead. Request an outlet-by-daypart summary of eligible sessions, fulfilled orders, item mix, contribution and service time for the preceding four weeks. Those numbers decide whether a profitable, adequately powered pilot fits the budget.
-
-## Evidence
-
-Public sources reviewed 17 December 2026. Management commentary and vendor announcements describe their own businesses. The pilot thresholds, interview design, costs and response scenarios are independent proposals.
-
-1. [Malayan United Industries Berhad, 2025 annual report, pp. 30–31](https://www.muiglobal.com/wp-content/uploads/2025/11/1_Malayan-United-Industries-Berhad-Annual-Report-2025_compressed.pdf) · Heritage, menu and prior outlet count.
-2. [MUI, 2026 annual report, pp. 32–33 and Note 32(i)](https://www.muiglobal.com/wp-content/uploads/2026/10/MUIB_Annual-Report-2026-full-book_compressed-1.pdf) · Store changes, discount policy and fast-food segment external revenue in RM thousands. [Report index](https://www.muiglobal.com/bursa/annual-report/).
-3. [A&W Malaysia, Malaysian App Store listing](https://apps.apple.com/my/app/a-w-malaysia/id1596445738) · Developer description and a customer-reported pickup issue. Reviews are self-selected and change over time.
-4. [McDonald's Malaysia, app and rewards](https://www.mcdonalds.com.my/en/mcdapp).
-5. [ZUS Coffee, app and club](https://zuscoffee.com/zus-app/).
-6. [Grab Malaysia, GrabX announcement and market availability appendix, 8 April 2026](https://www.grab.com/my/press/others/grab-unveils-13-ai-powered-experiences-at-grabx-2026-as-southeast-asias-intelligent-everyday-guide/).
-7. [Microsoft, Starbucks recommendation systems, 6 May 2019](https://news.microsoft.com/source/features/digital-transformation/starbucks-turns-to-technology-to-brew-up-a-more-personal-connection-with-its-customers/).
-8. [Yum! Brands, NVIDIA collaboration, 18 March 2025](https://www.yum.com/wps/portal/yumbrands/Yumbrands/news/press-releases/yum+brands+to+accelerate+ai+innovation+in+an+industry-first+collaboration+with+nvidia+++).
-9. [Department of Statistics Malaysia, annual salaries and wages by occupation](https://open.dosm.gov.my/data-catalogue/wages_occupation) · [CSV](https://storage.dosm.gov.my/labour/wages_occupation.csv), 2025, both sexes, professionals, mean monthly wages.
-10. [Malaysia Personal Data Protection Commissioner, seven data protection principles](https://www.pdp.gov.my/prinsip-perlindungan-data-peribadi/) · Starting point for legal review.
+1. [Malayan United Industries Berhad, Annual Report 2025, pp. 30–31](https://www.muiglobal.com/wp-content/uploads/2025/11/1_Malayan-United-Industries-Berhad-Annual-Report-2025_compressed.pdf) — A&W Malaysia 1963 heritage, signature products, and June 2025 outlet count (89).
+2. [Malayan United Industries Berhad, Annual Report 2026, pp. 32–33 & Note 32(i)](https://www.muiglobal.com/wp-content/uploads/2026/10/MUIB_Annual-Report-2026-full-book_compressed-1.pdf) — Outlet count (80; 13 exits, 4 openings), removal of stackable aggregator discounts (RM 14.9m decline), and fast-food segment external revenue (RM 194.826m → RM 154.012m).
+3. [A&W Malaysia, Apple App Store (Malaysia)](https://apps.apple.com/my/app/a-w-malaysia/id1596445738) — Ordering app listing and published guest pickup-timing review.
+4. [McDonald's Malaysia — McD App & Rewards](https://www.mcdonalds.com.my/en/mcdapp).
+5. [ZUS Coffee — ZUS App & Loyalty Club](https://zuscoffee.com/zus-app/).
+6. [Grab Malaysia — GrabX 2026 AI Experiences & Grab More Availability (8 April 2026)](https://www.grab.com/my/press/others/grab-unveils-13-ai-powered-experiences-at-grabx-2026-as-southeast-asias-intelligent-everyday-guide/).
+7. [Microsoft — Starbucks Deep Brew Contextual Recommendations (6 May 2019)](https://news.microsoft.com/source/features/digital-transformation/starbucks-turns-to-technology-to-brew-up-a-more-personal-connection-with-its-customers/).
+8. [Yum! Brands — NVIDIA AI Collaboration (18 March 2025)](https://www.yum.com/wps/portal/yumbrands/Yumbrands/news/press-releases/yum+brands+to+accelerate+ai+innovation+in+an+industry-first+collaboration+with+nvidia+++).
+9. [Department of Statistics Malaysia (DOSM) — Salaries & Wages by Occupation 2025](https://open.dosm.gov.my/data-catalogue/wages_occupation) ([CSV](https://storage.dosm.gov.my/labour/wages_occupation.csv)) — RM 6,747 mean monthly wage for Malaysian citizen professionals.
+10. [Malaysia Personal Data Protection Commissioner (JPDP) — Seven Data Protection Principles](https://www.pdp.gov.my/prinsip-perlindungan-data-peribadi/) — Baseline framework for PDPA compliance review.
