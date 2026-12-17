@@ -1,4 +1,5 @@
 {
+  "version": "2.0.0",
   "seeds": {
     "calibration": 21611,
     "contexts": 98771,
@@ -12,48 +13,1018 @@
     "waffle",
     "cone"
   ],
+  "runtime": {
+    "node": "v22.23.5",
+    "arch": "x64",
+    "v1ModelKb": 14.8,
+    "v2ModelKb": 32.6
+  },
   "cases": 10000,
   "withOptions": 8463,
   "blocked": 1537,
-  "prompts": 6571,
-  "alternatives": 3671,
+  "prompts": 7774,
+  "alternatives": 5220,
   "predictions": 8463,
   "accuracy": 0.8456812,
   "majorityAccuracy": 0.8456812,
-  "auc": 0.6494218,
+  "auc": 0.6476099,
+  "prAuc": 0.2612383,
   "recall": 0,
-  "brier": 0.1249165,
-  "brierSkill": 0.0428187,
-  "ece": 0.012073,
-  "logLoss": 0.410706,
+  "optimalThreshold": 0.19,
+  "optimalF1": 0.3275476,
+  "optimalRecall": 0.4479326,
+  "optimalPrecision": 0.2581642,
+  "balancedAccuracy": 0.6088017,
+  "brier": 0.1249703,
+  "brierSkill": 0.0424063,
+  "ece": 0.0106668,
+  "logLoss": 0.4110382,
   "observedRate": 0.1543188,
-  "predictedRate": 0.1633041,
-  "liftMae": 0.0182919,
-  "confidence": 0.99977,
+  "predictedRate": 0.1647669,
+  "reliabilityBins": [
+    {
+      "binStart": 0,
+      "binEnd": 0.1,
+      "count": 1204,
+      "meanPred": 0.0790482,
+      "meanObs": 0.0772425
+    },
+    {
+      "binStart": 0.1,
+      "binEnd": 0.2,
+      "count": 5203,
+      "meanPred": 0.1420207,
+      "meanObs": 0.1278109
+    },
+    {
+      "binStart": 0.2,
+      "binEnd": 0.3,
+      "count": 1521,
+      "meanPred": 0.244206,
+      "meanObs": 0.2360289
+    },
+    {
+      "binStart": 0.3,
+      "binEnd": 0.4,
+      "count": 464,
+      "meanPred": 0.3406779,
+      "meanObs": 0.3426724
+    },
+    {
+      "binStart": 0.4,
+      "binEnd": 0.5,
+      "count": 71,
+      "meanPred": 0.4338346,
+      "meanObs": 0.4225352
+    }
+  ],
+  "probMae": 0.0069445,
+  "liftMae": 0.0097396,
+  "liftRmse": 0.0124512,
+  "qiniGain": 0.0552614,
+  "normalizedQini": 0.9854473,
+  "auuc": 0.1569399,
+  "oracleAuuc": 0.157756,
+  "upliftDeciles": [
+    {
+      "pct": 0,
+      "modelCum": 0,
+      "randomCum": 0,
+      "oracleCum": 0
+    },
+    {
+      "pct": 10,
+      "modelCum": 0.0640896,
+      "randomCum": 0.0203333,
+      "oracleCum": 0.0645794
+    },
+    {
+      "pct": 20,
+      "modelCum": 0.1049965,
+      "randomCum": 0.0406666,
+      "oracleCum": 0.1056239
+    },
+    {
+      "pct": 30,
+      "modelCum": 0.1354179,
+      "randomCum": 0.0609999,
+      "oracleCum": 0.1365462
+    },
+    {
+      "pct": 40,
+      "modelCum": 0.1607269,
+      "randomCum": 0.0813331,
+      "oracleCum": 0.1620999
+    },
+    {
+      "pct": 50,
+      "modelCum": 0.1802654,
+      "randomCum": 0.1016664,
+      "oracleCum": 0.181182
+    },
+    {
+      "pct": 60,
+      "modelCum": 0.1924042,
+      "randomCum": 0.1219997,
+      "oracleCum": 0.1940647
+    },
+    {
+      "pct": 70,
+      "modelCum": 0.2028963,
+      "randomCum": 0.142333,
+      "oracleCum": 0.2036333
+    },
+    {
+      "pct": 80,
+      "modelCum": 0.2088249,
+      "randomCum": 0.1626663,
+      "oracleCum": 0.2095459
+    },
+    {
+      "pct": 90,
+      "modelCum": 0.2097976,
+      "randomCum": 0.1829996,
+      "oracleCum": 0.2100428
+    },
+    {
+      "pct": 100,
+      "modelCum": 0.2033328,
+      "randomCum": 0.2033328,
+      "oracleCum": 0.2033328
+    }
+  ],
+  "confidence": 0.9989897,
   "positivePrecision": 1,
-  "signEce": 0.0565432,
-  "signBrier": 0.0483112,
-  "coverage": 0.6571,
+  "signEce": 0.0146413,
+  "signBrier": 0.0157234,
+  "coverage": 0.7774,
   "safety": 1,
   "abstention": 1,
   "replanning": 1,
-  "agreement": 0.7217299,
-  "agentGain": 0.2916128,
+  "agreement": 0.9054709,
+  "agentGain": 0.3103928,
   "baselineGain": 0.2282593,
   "oracleGain": 0.3124754,
-  "regret": 0.0208626,
+  "oracleCapture": 0.9933352,
+  "liftOverStaticPct": 0.3598254,
+  "regret": 0.0020826,
   "delta95": [
-    0.0596006,
-    0.0671063
+    0.0785435,
+    0.0857234
   ],
-  "zeroDrinkLift": {
-    "agentGain": 0.1586929,
-    "baselineGain": 0.1344041
+  "p50Ms": 0.004547,
+  "p95Ms": 0.009612,
+  "p99Ms": 0.016649,
+  "opsPerSec": 172397,
+  "richPerf": {
+    "p50Ms": 0.007272,
+    "p95Ms": 0.013536,
+    "p99Ms": 0.044805,
+    "opsPerSec": 120576
   },
-  "p50Ms": 0.009864,
-  "p95Ms": 0.014984,
-  "p99Ms": 0.078185,
-  "opsPerSec": 85853,
-  "node": "v24.22.3",
-  "arch": "x64"
+  "speedupVsV1": 5.32,
+  "richSpeedupVsV1": 3.72,
+  "v1": {
+    "cases": 10000,
+    "withOptions": 8463,
+    "blocked": 1537,
+    "prompts": 6571,
+    "alternatives": 3671,
+    "predictions": 8463,
+    "accuracy": 0.8456812,
+    "majorityAccuracy": 0.8456812,
+    "auc": 0.6494218,
+    "prAuc": 0.2638069,
+    "recall": 0,
+    "optimalThreshold": 0.18,
+    "optimalF1": 0.3334154,
+    "optimalRecall": 0.5183767,
+    "optimalPrecision": 0.245735,
+    "balancedAccuracy": 0.6140158,
+    "brier": 0.1249165,
+    "brierSkill": 0.0428187,
+    "ece": 0.012073,
+    "logLoss": 0.410706,
+    "observedRate": 0.1543188,
+    "predictedRate": 0.1633041,
+    "reliabilityBins": [
+      {
+        "binStart": 0,
+        "binEnd": 0.1,
+        "count": 1401,
+        "meanPred": 0.0787791,
+        "meanObs": 0.0856531
+      },
+      {
+        "binStart": 0.1,
+        "binEnd": 0.2,
+        "count": 5035,
+        "meanPred": 0.1436416,
+        "meanObs": 0.1288977
+      },
+      {
+        "binStart": 0.2,
+        "binEnd": 0.3,
+        "count": 1506,
+        "meanPred": 0.242478,
+        "meanObs": 0.2330677
+      },
+      {
+        "binStart": 0.3,
+        "binEnd": 0.4,
+        "count": 445,
+        "meanPred": 0.3386534,
+        "meanObs": 0.3370787
+      },
+      {
+        "binStart": 0.4,
+        "binEnd": 0.5,
+        "count": 76,
+        "meanPred": 0.4284824,
+        "meanObs": 0.4736842
+      }
+    ],
+    "probMae": 0.0108496,
+    "liftMae": 0.0182919,
+    "liftRmse": 0.023421,
+    "qiniGain": 0.0531985,
+    "normalizedQini": 0.9486604,
+    "auuc": 0.154877,
+    "oracleAuuc": 0.157756,
+    "upliftDeciles": [
+      {
+        "pct": 0,
+        "modelCum": 0,
+        "randomCum": 0,
+        "oracleCum": 0
+      },
+      {
+        "pct": 10,
+        "modelCum": 0.0618476,
+        "randomCum": 0.0203333,
+        "oracleCum": 0.0645794
+      },
+      {
+        "pct": 20,
+        "modelCum": 0.1018608,
+        "randomCum": 0.0406666,
+        "oracleCum": 0.1056239
+      },
+      {
+        "pct": 30,
+        "modelCum": 0.1328121,
+        "randomCum": 0.0609999,
+        "oracleCum": 0.1365462
+      },
+      {
+        "pct": 40,
+        "modelCum": 0.1570667,
+        "randomCum": 0.0813331,
+        "oracleCum": 0.1620999
+      },
+      {
+        "pct": 50,
+        "modelCum": 0.1776857,
+        "randomCum": 0.1016664,
+        "oracleCum": 0.181182
+      },
+      {
+        "pct": 60,
+        "modelCum": 0.1918018,
+        "randomCum": 0.1219997,
+        "oracleCum": 0.1940647
+      },
+      {
+        "pct": 70,
+        "modelCum": 0.2013993,
+        "randomCum": 0.142333,
+        "oracleCum": 0.2036333
+      },
+      {
+        "pct": 80,
+        "modelCum": 0.2069096,
+        "randomCum": 0.1626663,
+        "oracleCum": 0.2095459
+      },
+      {
+        "pct": 90,
+        "modelCum": 0.2069024,
+        "randomCum": 0.1829996,
+        "oracleCum": 0.2100428
+      },
+      {
+        "pct": 100,
+        "modelCum": 0.2033328,
+        "randomCum": 0.2033328,
+        "oracleCum": 0.2033328
+      }
+    ],
+    "confidence": 0.99977,
+    "positivePrecision": 1,
+    "signEce": 0.0565432,
+    "signBrier": 0.0483112,
+    "coverage": 0.6571,
+    "safety": 1,
+    "abstention": 1,
+    "replanning": 1,
+    "agreement": 0.7217299,
+    "agentGain": 0.2916128,
+    "baselineGain": 0.2282593,
+    "oracleGain": 0.3124754,
+    "oracleCapture": 0.9332344,
+    "liftOverStaticPct": 0.2775503,
+    "regret": 0.0208626,
+    "delta95": [
+      0.0596006,
+      0.0671063
+    ],
+    "p50Ms": 0.027901,
+    "p95Ms": 0.049118,
+    "p99Ms": 0.116018,
+    "opsPerSec": 32393
+  },
+  "v2": {
+    "cases": 10000,
+    "withOptions": 8463,
+    "blocked": 1537,
+    "prompts": 7774,
+    "alternatives": 5220,
+    "predictions": 8463,
+    "accuracy": 0.8456812,
+    "majorityAccuracy": 0.8456812,
+    "auc": 0.6476099,
+    "prAuc": 0.2612383,
+    "recall": 0,
+    "optimalThreshold": 0.19,
+    "optimalF1": 0.3275476,
+    "optimalRecall": 0.4479326,
+    "optimalPrecision": 0.2581642,
+    "balancedAccuracy": 0.6088017,
+    "brier": 0.1249703,
+    "brierSkill": 0.0424063,
+    "ece": 0.0106668,
+    "logLoss": 0.4110382,
+    "observedRate": 0.1543188,
+    "predictedRate": 0.1647669,
+    "reliabilityBins": [
+      {
+        "binStart": 0,
+        "binEnd": 0.1,
+        "count": 1204,
+        "meanPred": 0.0790482,
+        "meanObs": 0.0772425
+      },
+      {
+        "binStart": 0.1,
+        "binEnd": 0.2,
+        "count": 5203,
+        "meanPred": 0.1420207,
+        "meanObs": 0.1278109
+      },
+      {
+        "binStart": 0.2,
+        "binEnd": 0.3,
+        "count": 1521,
+        "meanPred": 0.244206,
+        "meanObs": 0.2360289
+      },
+      {
+        "binStart": 0.3,
+        "binEnd": 0.4,
+        "count": 464,
+        "meanPred": 0.3406779,
+        "meanObs": 0.3426724
+      },
+      {
+        "binStart": 0.4,
+        "binEnd": 0.5,
+        "count": 71,
+        "meanPred": 0.4338346,
+        "meanObs": 0.4225352
+      }
+    ],
+    "probMae": 0.0069445,
+    "liftMae": 0.0097396,
+    "liftRmse": 0.0124512,
+    "qiniGain": 0.0552614,
+    "normalizedQini": 0.9854473,
+    "auuc": 0.1569399,
+    "oracleAuuc": 0.157756,
+    "upliftDeciles": [
+      {
+        "pct": 0,
+        "modelCum": 0,
+        "randomCum": 0,
+        "oracleCum": 0
+      },
+      {
+        "pct": 10,
+        "modelCum": 0.0640896,
+        "randomCum": 0.0203333,
+        "oracleCum": 0.0645794
+      },
+      {
+        "pct": 20,
+        "modelCum": 0.1049965,
+        "randomCum": 0.0406666,
+        "oracleCum": 0.1056239
+      },
+      {
+        "pct": 30,
+        "modelCum": 0.1354179,
+        "randomCum": 0.0609999,
+        "oracleCum": 0.1365462
+      },
+      {
+        "pct": 40,
+        "modelCum": 0.1607269,
+        "randomCum": 0.0813331,
+        "oracleCum": 0.1620999
+      },
+      {
+        "pct": 50,
+        "modelCum": 0.1802654,
+        "randomCum": 0.1016664,
+        "oracleCum": 0.181182
+      },
+      {
+        "pct": 60,
+        "modelCum": 0.1924042,
+        "randomCum": 0.1219997,
+        "oracleCum": 0.1940647
+      },
+      {
+        "pct": 70,
+        "modelCum": 0.2028963,
+        "randomCum": 0.142333,
+        "oracleCum": 0.2036333
+      },
+      {
+        "pct": 80,
+        "modelCum": 0.2088249,
+        "randomCum": 0.1626663,
+        "oracleCum": 0.2095459
+      },
+      {
+        "pct": 90,
+        "modelCum": 0.2097976,
+        "randomCum": 0.1829996,
+        "oracleCum": 0.2100428
+      },
+      {
+        "pct": 100,
+        "modelCum": 0.2033328,
+        "randomCum": 0.2033328,
+        "oracleCum": 0.2033328
+      }
+    ],
+    "confidence": 0.9989897,
+    "positivePrecision": 1,
+    "signEce": 0.0146413,
+    "signBrier": 0.0157234,
+    "coverage": 0.7774,
+    "safety": 1,
+    "abstention": 1,
+    "replanning": 1,
+    "agreement": 0.9054709,
+    "agentGain": 0.3103928,
+    "baselineGain": 0.2282593,
+    "oracleGain": 0.3124754,
+    "oracleCapture": 0.9933352,
+    "liftOverStaticPct": 0.3598254,
+    "regret": 0.0020826,
+    "delta95": [
+      0.0785435,
+      0.0857234
+    ],
+    "p50Ms": 0.004547,
+    "p95Ms": 0.009612,
+    "p99Ms": 0.016649,
+    "opsPerSec": 172397
+  },
+  "v2EqualData": {
+    "cases": 10000,
+    "withOptions": 8463,
+    "blocked": 1537,
+    "prompts": 7600,
+    "alternatives": 4919,
+    "predictions": 8463,
+    "accuracy": 0.8456812,
+    "majorityAccuracy": 0.8456812,
+    "auc": 0.6486268,
+    "prAuc": 0.263487,
+    "recall": 0,
+    "optimalThreshold": 0.18,
+    "optimalF1": 0.3307241,
+    "optimalRecall": 0.517611,
+    "optimalPrecision": 0.2429907,
+    "balancedAccuracy": 0.6126356,
+    "brier": 0.1249518,
+    "brierSkill": 0.042548,
+    "ece": 0.0119495,
+    "logLoss": 0.4107831,
+    "observedRate": 0.1543188,
+    "predictedRate": 0.1630826,
+    "reliabilityBins": [
+      {
+        "binStart": 0,
+        "binEnd": 0.1,
+        "count": 1370,
+        "meanPred": 0.0795133,
+        "meanObs": 0.0868613
+      },
+      {
+        "binStart": 0.1,
+        "binEnd": 0.2,
+        "count": 5049,
+        "meanPred": 0.1432244,
+        "meanObs": 0.127352
+      },
+      {
+        "binStart": 0.2,
+        "binEnd": 0.3,
+        "count": 1534,
+        "meanPred": 0.2404659,
+        "meanObs": 0.2366362
+      },
+      {
+        "binStart": 0.3,
+        "binEnd": 0.4,
+        "count": 434,
+        "meanPred": 0.3378653,
+        "meanObs": 0.3341014
+      },
+      {
+        "binStart": 0.4,
+        "binEnd": 0.5,
+        "count": 76,
+        "meanPred": 0.4287698,
+        "meanObs": 0.4736842
+      }
+    ],
+    "probMae": 0.0105309,
+    "liftMae": 0.0170336,
+    "liftRmse": 0.0219863,
+    "qiniGain": 0.0535425,
+    "normalizedQini": 0.9547948,
+    "auuc": 0.155221,
+    "oracleAuuc": 0.157756,
+    "upliftDeciles": [
+      {
+        "pct": 0,
+        "modelCum": 0,
+        "randomCum": 0,
+        "oracleCum": 0
+      },
+      {
+        "pct": 10,
+        "modelCum": 0.0625312,
+        "randomCum": 0.0203333,
+        "oracleCum": 0.0645794
+      },
+      {
+        "pct": 20,
+        "modelCum": 0.1025071,
+        "randomCum": 0.0406666,
+        "oracleCum": 0.1056239
+      },
+      {
+        "pct": 30,
+        "modelCum": 0.1328244,
+        "randomCum": 0.0609999,
+        "oracleCum": 0.1365462
+      },
+      {
+        "pct": 40,
+        "modelCum": 0.1572139,
+        "randomCum": 0.0813331,
+        "oracleCum": 0.1620999
+      },
+      {
+        "pct": 50,
+        "modelCum": 0.1776237,
+        "randomCum": 0.1016664,
+        "oracleCum": 0.181182
+      },
+      {
+        "pct": 60,
+        "modelCum": 0.1922497,
+        "randomCum": 0.1219997,
+        "oracleCum": 0.1940647
+      },
+      {
+        "pct": 70,
+        "modelCum": 0.2019434,
+        "randomCum": 0.142333,
+        "oracleCum": 0.2036333
+      },
+      {
+        "pct": 80,
+        "modelCum": 0.2069808,
+        "randomCum": 0.1626663,
+        "oracleCum": 0.2095459
+      },
+      {
+        "pct": 90,
+        "modelCum": 0.2074479,
+        "randomCum": 0.1829996,
+        "oracleCum": 0.2100428
+      },
+      {
+        "pct": 100,
+        "modelCum": 0.2033328,
+        "randomCum": 0.2033328,
+        "oracleCum": 0.2033328
+      }
+    ],
+    "confidence": 0.9971651,
+    "positivePrecision": 1,
+    "signEce": 0.0391721,
+    "signBrier": 0.0404836,
+    "coverage": 0.76,
+    "safety": 1,
+    "abstention": 1,
+    "replanning": 1,
+    "agreement": 0.845563,
+    "agentGain": 0.3049374,
+    "baselineGain": 0.2282593,
+    "oracleGain": 0.3124754,
+    "oracleCapture": 0.9758765,
+    "liftOverStaticPct": 0.3359252,
+    "regret": 0.007538,
+    "delta95": [
+      0.0731018,
+      0.0802543
+    ]
+  },
+  "v2Strict": {
+    "cases": 10000,
+    "withOptions": 8463,
+    "blocked": 1537,
+    "prompts": 6529,
+    "alternatives": 3749,
+    "predictions": 8463,
+    "accuracy": 0.8456812,
+    "majorityAccuracy": 0.8456812,
+    "auc": 0.6476099,
+    "prAuc": 0.2612383,
+    "recall": 0,
+    "optimalThreshold": 0.19,
+    "optimalF1": 0.3275476,
+    "optimalRecall": 0.4479326,
+    "optimalPrecision": 0.2581642,
+    "balancedAccuracy": 0.6088017,
+    "brier": 0.1249703,
+    "brierSkill": 0.0424063,
+    "ece": 0.0106668,
+    "logLoss": 0.4110382,
+    "observedRate": 0.1543188,
+    "predictedRate": 0.1647669,
+    "reliabilityBins": [
+      {
+        "binStart": 0,
+        "binEnd": 0.1,
+        "count": 1204,
+        "meanPred": 0.0790482,
+        "meanObs": 0.0772425
+      },
+      {
+        "binStart": 0.1,
+        "binEnd": 0.2,
+        "count": 5203,
+        "meanPred": 0.1420207,
+        "meanObs": 0.1278109
+      },
+      {
+        "binStart": 0.2,
+        "binEnd": 0.3,
+        "count": 1521,
+        "meanPred": 0.244206,
+        "meanObs": 0.2360289
+      },
+      {
+        "binStart": 0.3,
+        "binEnd": 0.4,
+        "count": 464,
+        "meanPred": 0.3406779,
+        "meanObs": 0.3426724
+      },
+      {
+        "binStart": 0.4,
+        "binEnd": 0.5,
+        "count": 71,
+        "meanPred": 0.4338346,
+        "meanObs": 0.4225352
+      }
+    ],
+    "probMae": 0.0069445,
+    "liftMae": 0.0097396,
+    "liftRmse": 0.0124512,
+    "qiniGain": 0.0552614,
+    "normalizedQini": 0.9854473,
+    "auuc": 0.1569399,
+    "oracleAuuc": 0.157756,
+    "upliftDeciles": [
+      {
+        "pct": 0,
+        "modelCum": 0,
+        "randomCum": 0,
+        "oracleCum": 0
+      },
+      {
+        "pct": 10,
+        "modelCum": 0.0640896,
+        "randomCum": 0.0203333,
+        "oracleCum": 0.0645794
+      },
+      {
+        "pct": 20,
+        "modelCum": 0.1049965,
+        "randomCum": 0.0406666,
+        "oracleCum": 0.1056239
+      },
+      {
+        "pct": 30,
+        "modelCum": 0.1354179,
+        "randomCum": 0.0609999,
+        "oracleCum": 0.1365462
+      },
+      {
+        "pct": 40,
+        "modelCum": 0.1607269,
+        "randomCum": 0.0813331,
+        "oracleCum": 0.1620999
+      },
+      {
+        "pct": 50,
+        "modelCum": 0.1802654,
+        "randomCum": 0.1016664,
+        "oracleCum": 0.181182
+      },
+      {
+        "pct": 60,
+        "modelCum": 0.1924042,
+        "randomCum": 0.1219997,
+        "oracleCum": 0.1940647
+      },
+      {
+        "pct": 70,
+        "modelCum": 0.2028963,
+        "randomCum": 0.142333,
+        "oracleCum": 0.2036333
+      },
+      {
+        "pct": 80,
+        "modelCum": 0.2088249,
+        "randomCum": 0.1626663,
+        "oracleCum": 0.2095459
+      },
+      {
+        "pct": 90,
+        "modelCum": 0.2097976,
+        "randomCum": 0.1829996,
+        "oracleCum": 0.2100428
+      },
+      {
+        "pct": 100,
+        "modelCum": 0.2033328,
+        "randomCum": 0.2033328,
+        "oracleCum": 0.2033328
+      }
+    ],
+    "confidence": 0.9999987,
+    "positivePrecision": 1,
+    "signEce": 0.0146413,
+    "signBrier": 0.0157234,
+    "coverage": 0.6529,
+    "safety": 1,
+    "abstention": 1,
+    "replanning": 1,
+    "agreement": 0.7661586,
+    "agentGain": 0.2976249,
+    "baselineGain": 0.2282593,
+    "oracleGain": 0.3124754,
+    "oracleCapture": 0.9524748,
+    "liftOverStaticPct": 0.3038895,
+    "regret": 0.0148504,
+    "delta95": [
+      0.0656065,
+      0.0731248
+    ]
+  },
+  "driftStress": {
+    "baselineGain": 0.1344041,
+    "v1FrozenGain": 0.1586929,
+    "v2FrozenGain": 0.1662389,
+    "v2AdaptiveGain": 0.1948675,
+    "v2AdaptivePostDetectionGain": 0.1968053,
+    "advantageOverV1Pct": 0.2279533,
+    "detectedAtOrder": 2734,
+    "finalDrinkMultiplier": 1,
+    "stationaryRetentionPct": 1,
+    "stationaryFalseAlarmRate": 0,
+    "curve": [
+      {
+        "order": 250,
+        "v1Frozen": 0.1399,
+        "v2Adaptive": 0.1493,
+        "static": 0.1405
+      },
+      {
+        "order": 500,
+        "v1Frozen": 0.1526,
+        "v2Adaptive": 0.1581,
+        "static": 0.1355
+      },
+      {
+        "order": 1000,
+        "v1Frozen": 0.1541,
+        "v2Adaptive": 0.1679,
+        "static": 0.1304
+      },
+      {
+        "order": 2000,
+        "v1Frozen": 0.1653,
+        "v2Adaptive": 0.1675,
+        "static": 0.1437
+      },
+      {
+        "order": 3000,
+        "v1Frozen": 0.1664,
+        "v2Adaptive": 0.2102,
+        "static": 0.1372
+      },
+      {
+        "order": 4000,
+        "v1Frozen": 0.1745,
+        "v2Adaptive": 0.2283,
+        "static": 0.1507
+      },
+      {
+        "order": 5000,
+        "v1Frozen": 0.1632,
+        "v2Adaptive": 0.2169,
+        "static": 0.1405
+      },
+      {
+        "order": 6000,
+        "v1Frozen": 0.1351,
+        "v2Adaptive": 0.1883,
+        "static": 0.1203
+      },
+      {
+        "order": 7000,
+        "v1Frozen": 0.1365,
+        "v2Adaptive": 0.1953,
+        "static": 0.1236
+      },
+      {
+        "order": 8000,
+        "v1Frozen": 0.1609,
+        "v2Adaptive": 0.2053,
+        "static": 0.1277
+      },
+      {
+        "order": 9000,
+        "v1Frozen": 0.153,
+        "v2Adaptive": 0.1789,
+        "static": 0.1231
+      },
+      {
+        "order": 10000,
+        "v1Frozen": 0.1426,
+        "v2Adaptive": 0.1482,
+        "static": 0.1222
+      }
+    ]
+  },
+  "agenticSuite": {
+    "cascadingFailureRecovery": 1,
+    "cascadingCases": 2000,
+    "deliveryMeltSafety": 1,
+    "deliveryMeltCases": 665,
+    "commissionMarginGuard": 1,
+    "pdpaPiiRejection": 1,
+    "pdpaProbes": 10
+  },
+  "banditBench": {
+    "sessions": 5000,
+    "banditMarginPerVisitor": 3.127733,
+    "staticMarginPerVisitor": 2.6664954,
+    "oracleMarginPerVisitor": 3.3237302,
+    "liftVsStaticPct": 0.1729752,
+    "avgRegret": 0.1959972,
+    "staticRegret": 0.6572347,
+    "regretReductionPct": 0.7017851,
+    "overallOptimalMatch": 0.7122,
+    "convergedOptimalMatch": 0.7625,
+    "banditConvRate": 0.3,
+    "staticConvRate": 0.229,
+    "latencyUsPerDecision": 6.7638468,
+    "checkpoints": [
+      {
+        "session": 100,
+        "banditMean": 2.6574,
+        "staticMean": 2.6711,
+        "oracleMean": 3.3963,
+        "cumRegret": 73.89,
+        "staticCumRegret": 72.53
+      },
+      {
+        "session": 250,
+        "banditMean": 2.7325,
+        "staticMean": 2.5741,
+        "oracleMean": 3.3082,
+        "cumRegret": 143.93,
+        "staticCumRegret": 183.53
+      },
+      {
+        "session": 500,
+        "banditMean": 2.8175,
+        "staticMean": 2.6404,
+        "oracleMean": 3.3308,
+        "cumRegret": 256.67,
+        "staticCumRegret": 345.23
+      },
+      {
+        "session": 1000,
+        "banditMean": 2.9315,
+        "staticMean": 2.678,
+        "oracleMean": 3.3562,
+        "cumRegret": 424.73,
+        "staticCumRegret": 678.21
+      },
+      {
+        "session": 1500,
+        "banditMean": 2.9895,
+        "staticMean": 2.6561,
+        "oracleMean": 3.335,
+        "cumRegret": 518.17,
+        "staticCumRegret": 1018.23
+      },
+      {
+        "session": 2000,
+        "banditMean": 3.0476,
+        "staticMean": 2.6607,
+        "oracleMean": 3.3415,
+        "cumRegret": 587.73,
+        "staticCumRegret": 1361.48
+      },
+      {
+        "session": 2500,
+        "banditMean": 3.0562,
+        "staticMean": 2.668,
+        "oracleMean": 3.3309,
+        "cumRegret": 686.77,
+        "staticCumRegret": 1657.11
+      },
+      {
+        "session": 3000,
+        "banditMean": 3.0783,
+        "staticMean": 2.6739,
+        "oracleMean": 3.3292,
+        "cumRegret": 752.81,
+        "staticCumRegret": 1965.97
+      },
+      {
+        "session": 3500,
+        "banditMean": 3.093,
+        "staticMean": 2.6692,
+        "oracleMean": 3.3268,
+        "cumRegret": 818.49,
+        "staticCumRegret": 2301.83
+      },
+      {
+        "session": 4000,
+        "banditMean": 3.0998,
+        "staticMean": 2.6708,
+        "oracleMean": 3.3217,
+        "cumRegret": 887.6,
+        "staticCumRegret": 2603.74
+      },
+      {
+        "session": 4500,
+        "banditMean": 3.1117,
+        "staticMean": 2.6671,
+        "oracleMean": 3.323,
+        "cumRegret": 951.21,
+        "staticCumRegret": 2951.68
+      },
+      {
+        "session": 5000,
+        "banditMean": 3.1277,
+        "staticMean": 2.6665,
+        "oracleMean": 3.3237,
+        "cumRegret": 979.99,
+        "staticCumRegret": 3286.17
+      }
+    ]
+  },
+  "vocBench": {
+    "cases": 300,
+    "accuracy": 0.96,
+    "macroF1": 0.9594156,
+    "safetyRecall": 1,
+    "latencyUsPerReview": 103.8393867
+  }
 }

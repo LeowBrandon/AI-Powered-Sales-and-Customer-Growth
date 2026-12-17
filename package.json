@@ -1,33 +1,22 @@
 {
-  "name": "float-growth-agent",
+  "name": "float-v2-growth-agent",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
+  "description": "Float v2 — Zero-dependency Agentic AI Sales & Customer Growth Platform for A&W Malaysia",
   "type": "module",
   "engines": {
     "node": ">=22.12.0"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
+    "dev": "node scripts/serve.js",
+    "build": "node scripts/build.js",
+    "preview": "node scripts/serve.js --dist",
+    "portable": "node scripts/build.js",
     "test": "node --test",
     "train": "node scripts/train.js",
     "benchmark": "node bench/run.js",
-    "test:ui": "playwright test",
-    "screenshots": "node scripts/screenshots.js",
-    "portable": "npm run build && node scripts/portable.js"
+    "test:ui": "python3 e2e/app.py",
+    "screenshots": "python3 scripts/screenshots.py"
   },
-  "license": "MIT",
-  "dependencies": {
-    "@fontsource-variable/dm-sans": "^5.3.1",
-    "@fontsource-variable/manrope": "^5.3.2",
-    "lucide-react": "^1.93.0",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1"
-  },
-  "devDependencies": {
-    "@playwright/test": "^1.66.0",
-    "prettier": "^3.10.3",
-    "vite": "^8.4.4"
-  }
+  "license": "MIT"
 }
