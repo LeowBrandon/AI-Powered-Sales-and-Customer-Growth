@@ -70,12 +70,19 @@ flowchart LR
 
 Instead of v1's unpooled T-learner (which doubles treatment-effect variance and misses feature interactions), Float v2 fits a **30-parameter joint causal logistic model** per add-on item (`scripts/train.js`) using **4-fold cross-validated hierarchical L2 regularization** across 15 sparse binary features (`10` base basket/channel/daypart features + `5` domain interactions: `afternoon × group`, `dine-in × side`, `dine-in × afternoon`, `delivery × group`, `chicken × delivery`):
 
-$$\operatorname{logit} P(Y = 1 \mid x, T) = \alpha^\top x + T \cdot \tau^\top x$$
+```math
+\mathrm{logit}\,P(Y = 1 \mid x, T) = \alpha^\top x + T \cdot \tau^\top x
+```
 
-- **Exact Multivariate Delta-Method Uncertainty**: Inverting the full 30×30 penalized Fisher Information matrix yields exact joint covariance blocks $(\Sigma_{\alpha\alpha}, \Sigma_{\alpha\tau}, \Sigma_{\tau\tau})$. With $p_0 = \sigma(\hat\alpha^\top x)$, $p_1 = \sigma((\hat\alpha + \hat\tau)^\top x)$, $g_1 = p_1(1-p_1)$, and $g_0 = g_1 - p_0(1-p_0)$:
-  $$\operatorname{Var}(\hat\Delta) = g_0^2 (x^\top \Sigma_{\alpha\alpha} x) + 2 g_0 g_1 (x^\top \Sigma_{\alpha\tau} x) + g_1^2 (x^\top \Sigma_{\tau\tau} x)$$
-- **Zero-Allocation Sparse Inference**: Because binary feature vector $x$ has only 2–6 active entries per order, `activeFeatures()` writes active indices into a pre-allocated `Int32Array` and evaluates quadratic forms directly over flat `Float64Array` covariance blocks — cutting inference latency by **5.32×** over v1's nested `.reduce()` closures.
-- **Risk-Adjusted Lower Confidence Bound (LCB) Utility**: Candidates pass when net unit contribution $m_i^{\text{net}} > 0$, expected extra margin $\hat G_i = \hat\Delta_i m_i^{\text{net}} \ge \text{RM } 0.04$, calibrated positive-lift confidence $\Phi(\hat\Delta_i / \text{SE}_i) \ge 90\%$, and $\text{LCB}_{1.28} = (\hat\Delta_i - 1.28\,\text{SE}_i) m_i^{\text{net}} \ge 0$, ranked by $U_i = \hat G_i - 0.15\,\text{SE}_i m_i^{\text{net}}$. A **Strict Gate (v1 parity)** mode (`RM 0.15 / 97.5%`) is also available live in the Order Lab for direct comparison.
+**Exact Multivariate Delta-Method Uncertainty**: Inverting the full 30×30 penalized Fisher Information matrix yields exact joint covariance blocks $(\Sigma_{\alpha\alpha}, \Sigma_{\alpha\tau}, \Sigma_{\tau\tau})$. With $p_0 = \sigma(\hat\alpha^\top x)$, $p_1 = \sigma((\hat\alpha + \hat\tau)^\top x)$, $g_1 = p_1(1-p_1)$, and $g_0 = g_1 - p_0(1-p_0)$:
+
+```math
+\mathrm{Var}(\hat\Delta) = g_0^2 (x^\top \Sigma_{\alpha\alpha} x) + 2 g_0 g_1 (x^\top \Sigma_{\alpha\tau} x) + g_1^2 (x^\top \Sigma_{\tau\tau} x)
+```
+
+**Zero-Allocation Sparse Inference**: Because binary feature vector $x$ has only 2–6 active entries per order, `activeFeatures()` writes active indices into a pre-allocated `Int32Array` and evaluates quadratic forms directly over flat `Float64Array` covariance blocks — cutting inference latency by **5.32×** over v1's nested `.reduce()` closures.
+
+**Risk-Adjusted Lower Confidence Bound (LCB) Utility**: Candidates pass when net unit contribution $`m_i^{\text{net}} \gt 0`$, expected extra margin $`\hat G_i = \hat\Delta_i m_i^{\text{net}} \ge \text{RM } 0.04`$, calibrated positive-lift confidence $`\Phi(\hat\Delta_i / \text{SE}_i) \ge 90\%`$, and $`\text{LCB}_{1.28} = (\hat\Delta_i - 1.28\,\text{SE}_i) m_i^{\text{net}} \ge 0`$, ranked by $`U_i = \hat G_i - 0.15\,\text{SE}_i m_i^{\text{net}}`$. A **Strict Gate (v1 parity)** mode (`RM 0.15 / 97.5%`) is also available live in the Order Lab for direct comparison.
 
 ### 2. Online Concept Drift Guardian (`src/drift.js`)
 
